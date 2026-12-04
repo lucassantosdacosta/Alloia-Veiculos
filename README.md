@@ -128,7 +128,7 @@ Este é um projeto **acadêmico e sem fins comerciais**.
 
 ## Autor
 
-- **Nome:** *[seu nome]*
-- **Curso/Turma:** *[curso e turma]*
-- **Instituição:** *[escola]*
+- **Nome:** Lucas Santos da Costa
+- **Curso/Turma:** Técnico em Desenvolvimento de Sistemas - t1dev-t4
+- **Instituição:** Senai Mauá
 - **Ano:** 2026
